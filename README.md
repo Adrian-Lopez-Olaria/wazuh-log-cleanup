@@ -33,7 +33,7 @@ Interactive Bash script to safely clean up old Wazuh logs. Works on two layers s
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/wazuh-log-cleanup.git
+git clone https://github.com/Adrian-Lopez-Olaria/wazuh-log-cleanup.git
 cd wazuh-log-cleanup
 
 # 2. Make it executable
